@@ -12,4 +12,4 @@ All of the above inspired us to create this website. Because we are students, we
 
 ## Vision
 
-TBA
+For people with sleeping problems those who feel tired after waking up, and those who want to find a sleep cycle to wake up with a refreshing feeling. This web application provides the ability to calculate your sleeping time based on the sleep cycles, estimate the best times to fall asleep and wake up, and provide knowledge and suggestions about sleeping well.
