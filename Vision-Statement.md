@@ -6,9 +6,9 @@ Getting enough sleep to meet your body's needs will have positive effects on you
 
 All of the above inspired us to create this website. Because we are students, we have a lot of homework, projects, group work to do, and exams. Most of us will not have a good night's sleep so we may feel tired when we wake up. Therefore, we want to create a web that helps us know the time to sleep when we want to wake up at a specific time. By doing this we will feel more refreshed. This site will help you find the best times to sleep and wake up.
 
-Related websites that we have looked at this topic such as https://sleepcalculator.com/, https://www.sleepfoundation.org/bedtimecalculator. 
-Some sources for the data that we used such as https://www.cdc.gov/sleep/data_statistics.html, https://www.sleepassociation.org/about-sleep/sleep-statistics/.
-The web application will collect data from user input of their sleeping schedule with that data we can recommend a better sleeping schedule and compare their amount of sleep for any risk of diseases. 
+* Related websites that we have looked at this topic such as https://sleepcalculator.com/, https://www.sleepfoundation.org/bedtimecalculator. 
+* Some sources for the data that we used such as https://www.cdc.gov/sleep/data_statistics.html, https://www.sleepassociation.org/about-sleep/sleep-statistics/.
+* The web application will collect data from user input of their sleeping schedule with that data we can recommend a better sleeping schedule and compare their amount of sleep for any risk of diseases. 
 
 ## Vision
 
