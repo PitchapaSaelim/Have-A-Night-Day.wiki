@@ -9,3 +9,6 @@ Web application visitors can create accounts and login to Have A Night Day websi
 * Create the first model.
 * Setup the database.
 * Create a basic login page. 
+
+## Retrospective and TA Suggestions
+to be added.
