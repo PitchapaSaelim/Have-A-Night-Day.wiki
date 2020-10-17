@@ -1,0 +1,15 @@
+**Goal:** Web application visitors can access the registration page and a web application can collect data from users.
+
+## Features
+1. Web application has all blank pages.
+2. Web application has a basic navigation bar of all pages.
+3. Web application can collect data from users’ profiles.
+
+## Evaluation Criteria
+1. The web application can runs.
+2. Users' data are stored in the database.
+3. The web application has CSS styling and texts are easy to read.
+4. All code is committed to GitHub.
+
+## Retrospective and TA Suggestions
+to be added.
