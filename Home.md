@@ -4,6 +4,6 @@
 * [Requirements](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Requirements)
 
 Iteration
-* [Set up a project]()
+* [Set up a project](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Set-up-a-project)
 * [Iteration 1 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-1-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/1)
 * [Iteration 2 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-2-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/2)
