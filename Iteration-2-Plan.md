@@ -8,8 +8,9 @@
 ## Evaluation Criteria
 1. The web application can runs.
 2. Users' data are stored in the database.
-3. The web application has CSS styling and texts are easy to read.
-4. All code is committed to GitHub.
+3. All pages of the web application have a basic navigation bar.
+4. The web application has CSS styling and texts are easy to read.
+5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
 to be added.
