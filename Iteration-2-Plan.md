@@ -1,4 +1,4 @@
-**Goal:** a web application visitors can access the registration page and a web application can collect some data from users.
+**Goal:** web application visitors can access the registration page and a web application can collect some data from users.
 
 ## Features
 1. Web application has all blank pages.
