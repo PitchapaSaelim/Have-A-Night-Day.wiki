@@ -1,8 +1,8 @@
 **Goal:** a web application has a basic calculator on the calculator page and can collect some data from users.
 
 ## Features
-1. Web application has a basic calculator.
-2. Web application can collect birthday and gender from users’ profiles.
+1. A web application has a basic calculator.
+2. A web application can collect birthday and gender from users’ profiles.
 
 ## Evaluation Criteria
 1. The web application can runs.
