@@ -1,9 +1,9 @@
 **Goal:** web application visitors can access the registration page and a web application can collect some data from users.
 
 ## Features
-1. Web application has all blank pages.
-2. Web application has a basic navigation bar of all pages.
-3. Web application can collect first and last names from users’ profiles.
+1. A web application has all blank pages.
+2. A web application has a basic navigation bar of all pages.
+3. A web application can collect first and last names from users’ profiles.
 
 ## Evaluation Criteria
 1. The web application can runs.
