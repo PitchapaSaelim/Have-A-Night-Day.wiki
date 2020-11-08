@@ -5,10 +5,11 @@
 
 ## Evaluation Criteria
 1. The web application can runs.
-2. Users' sleep data are stored in the database.
-3. The calculator on a web application can calculate.
-4. The web application has CSS styling and texts are easy to read. 
-5. All code is committed to GitHub.
+2. Web visitors can calculate the sleep cycle when they input time.
+3. A web application shows the completed page when users calculate.
+4. Users' sleep data are stored in the database.
+5. The web application has CSS styling and texts are easy to read. 
+6. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
 to be added.
