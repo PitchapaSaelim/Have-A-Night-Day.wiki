@@ -12,5 +12,5 @@ Iteration
 * [Iteration 5 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-5-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/5)
 
 Code Review
-* [Procedure]()
-* [Checklist]()
+* [Procedure](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Procedure)
+* [Checklist](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Checklist)
