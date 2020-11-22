@@ -16,7 +16,7 @@
     ``` 
 * Windows: 
     ``` 
-    python ––version
+    ...\> python ––version
     ```
 ### How to Check Django Version 
 * Linux/MacOS:
@@ -25,12 +25,12 @@
     ```
 * Windows: 
     ``` 
-    ...\>py -m django --version
+    ...\> py -m django --version
     ```
 ### How to upgrade Django version
 > This command will upgrade django to the latest available version.
 ```
-pip install --upgrade django
+cmd> pip install --upgrade django
 ```
 ## How to clone Have-A-Night-Day project
 * Access to a command-line/terminal window.
@@ -57,6 +57,15 @@ pip install --upgrade django
 ## Instructions for setting up a virtual environment (virtualenv)
 > **a virtual environment** is a tool that helps to keep dependencies required by different projects separate by creating isolated python virtual environments for them.
 * Access to a command-line/terminal window.
+    * Install a virtual environment.
+        * Linux/MacOS:
+            ```
+            $ python3 -m pip install virtualenv
+            ```
+        * Windows:
+            ```
+            ...\> python -m pip install virtualenv
+            ```    
     * Create new virtual environment.
         * Linux/MacOS:
             ```
@@ -66,7 +75,6 @@ pip install --upgrade django
             ```
             ...\> virtualenv env
             ``` 
-    * Change directory to the directory that contain `env` file.
     * Activate a virtual environment.
         * Linux/MacOS:
             ```
@@ -78,28 +86,38 @@ pip install --upgrade django
             ``` 
 * *See more details about [Running Python Apps in a Virtual Environment](https://cpske.github.io/ISP/django/virtualenv).*
 ## Steps needed to configure the application for running
+* Access to a command-line/terminal window.
+* Change directory to the directory that contain `Have-A-Night-Day` folder.
+    ```
+    cmd> cd Have-A-Night-Day
+    ```
 * Install the require packages for this project.
-    * Access to a command-line/terminal window.
-        ```
-        cmd> pip install -r requirements.txt
-        ``` 
-        > Description of the require packages
-        * **coverage** is a measure used to describe the degree to which the source code of a program is executed when a particular test suite runs.
-        * **django-environ** allows you to use Twelve-factor methodology to configure your Django application with environment variables.
-        * **django-crispy-forms** is an application that helps to manage Django forms. It allows adjusting forms’ properties (such as method, send button or CSS classes) on the backend without having to re-write them in the template.
-        * **django-extensions** is a collection of custom extensions for the Django Framework.
+    ```
+    cmd> pip install -r requirements.txt
+    ``` 
+    > Description of the require packages
+    * **coverage** is a measure used to describe the degree to which the source code of a program is executed when a particular test suite runs.
+    * **django-environ** allows you to use Twelve-factor methodology to configure your Django application with environment variables.
+    * **django-crispy-forms** is an application that helps to manage Django forms. It allows adjusting forms’ properties (such as method, send button or CSS classes) on the backend without having to re-write them in the template.
+    * **django-extensions** is a collection of custom extensions for the Django Framework.
 * Running migrations
-    * Access to a command-line/terminal window.
-    * Change directory to the directory that contain `Have-A-Night-Day` folder.
-        * Linux/MacOS:
-            ```
-            $ python3 manage.py migrate
-            ```
-        * Windows:
-            ```
-            ...\> py manage.py migrate
-            ``` 
-
+    * Linux/MacOS:
+        ```
+        $ python3 manage.py migrate
+        ```
+    * Windows:
+        ```
+        ...\> py manage.py migrate
+        ``` 
+* Adding initial data to the database.
+    * Linux/MacOS:
+        ```
+        $ python3 manage.py loaddata users.json
+        ```
+    * Windows:
+        ```
+        ...\> py manage.py loaddata users.json
+        ``` 
 ## How to start the application and verify it is working
 1. **Clone** Have-A-Night-Day project to your machine. (*See how to clone the project above.*)
 2. Follows the **setting up a virtual environment** above.
@@ -129,6 +147,13 @@ pip install --upgrade django
                 Starting development server at http://127.0.0.1:8000/
                 Quit the server with CTRL-BREAK.
                 ``` 
-    * Follows the link http://127.0.0.1:8000/ 
-5. **Register** in the application.
-6. **Log in** with the user account that you created to the application.
+    * Follows the link http://127.0.0.1:8000/ in terminal window.
+5. **Log in** in the application with this account. 
+    ```
+    Username: user1
+    Password: passworduser1
+    ``` 
+6. Deactivate virtualenv when you want to quit the server.
+    ```
+    cmd> deactivate 
+    ``` 
