@@ -11,5 +11,5 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-- **Retrospective:** 
+- **Retrospective:** In this iteration, almost all work completed on time and on an iteration plan. After our daily meetings, we discussed the work that we will do on the next iteration, we will make a web application that has a feature about edit the profile that web visitors can edit the profile.
 - **TA Suggestions:** No TA Suggestions.
