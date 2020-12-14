@@ -12,4 +12,5 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-to be added.
+- **Retrospective:** In iteration 4, we have more tasks than the previous iteration but we have done all works although there is still a little work left that is not done on time. After we retrospective, we will try to arrange the time and work accordingly. After our daily meetings, we found some bugs in the code but we already fixed them.
+- **TA Suggestions:** No TA Suggestions.
