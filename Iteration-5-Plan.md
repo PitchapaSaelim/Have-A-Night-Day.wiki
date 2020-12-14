@@ -12,4 +12,5 @@
 6. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-to be added.
+- **Restrospective:** In this iteration, after we retrospective, some works are not done because of the problem that we didn't have enough time. We try to get the job done faster. The feature in this iteration has some bug that we will fix in the next iteration. 
+- **TA Suggestions:** Later PRs might be too small. If it isn't a complete feature, reviewers will have a hard time reviewing.
