@@ -13,5 +13,5 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-**Retrospective:** In iteration 2, after we retrospective, all works are finished. After we review some code, some code has a bug but it's fixed. 
-**TA Suggestions:** Don't use long-standing branches. If you are not using long-standing branches and are just using branches with the same names, stop doing that also. It's confusing to people reading the commit history. To enable screen reader support, press Ctrl+Alt+Z To learn about keyboard shortcuts, press Ctrl+slash. 
+- **Retrospective:** In iteration 2, after we retrospective, all works are finished. After we review some code, some code has a bug but it's fixed. 
+- **TA Suggestions:** Don't use long-standing branches. If you are not using long-standing branches and are just using branches with the same names, stop doing that also. It's confusing to people reading the commit history. To enable screen reader support, press Ctrl+Alt+Z To learn about keyboard shortcuts, press Ctrl+slash. 
