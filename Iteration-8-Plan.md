@@ -1,4 +1,4 @@
-**Goal:** A web application has features on the information page and users can assess their health by looking at sleep cycles.
+**Goal:** a web application has features on the information page and users can assess their health by looking at sleep cycles.
 
 ## Features
 1. A web application has a feature on the information page.
