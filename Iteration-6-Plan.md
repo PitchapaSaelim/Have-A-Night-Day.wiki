@@ -11,4 +11,5 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-to be added.
+- **Retrospective:** 
+- **TA Suggestions:** No TA Suggestions.
