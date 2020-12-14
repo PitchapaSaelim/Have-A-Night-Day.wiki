@@ -1,7 +1,7 @@
-**Goal:** web visitors can edit profile on the web application.
+**Goal:** a completed web application.
 
 ## Features
-1. A web application has a feature provides knowledge and suggestions about sleeping well.
+1. A web application has a feature that provides knowledge and suggestions about sleeping well.
 2. Web application visitors can choose a profile picture.
 
 ## Evaluation Criteria
@@ -11,6 +11,7 @@
 4. Web visitors can set your profile picture.
 5. The web application has CSS styling and texts are easy to read. 
 6. All code is committed to GitHub.
+7. A web application has all features and completed functions.
 
 ## Retrospective and TA Suggestions
 to be added.
