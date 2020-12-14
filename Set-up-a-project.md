@@ -9,4 +9,5 @@
 2. Mockups of the project finished.
 
 ## Retrospective and TA Suggestions
-No repo - created Tuesday, 13 Oct. Empty project board as of Wed, 14 Oct. After our team retrospective, we conclude that we should have better management of time and add more tasks to be done than before.
+** Retrospective:** In our daily meetings, we discussed the consistency of the workload and limited time each week and we plan and organize workloads to suit each iteration.
+**TA Suggestions:** No repo - created Tuesday, 13 Oct. Empty project board as of Wed, 14 Oct. After our team retrospective, we conclude that we should have better management of time and add more tasks to be done than before.
