@@ -1,8 +1,8 @@
-**Goal:** a web application that has a login page and web application visitors can create accounts and login to Have A Night Day website. 
+**Goal:** a web application that has a login page and web application visitors can create accounts and login to the Have A Night Day website. 
  
 ## Features
 1. Web application visitors can create accounts to Have A Night Day website. 
-2. Web application visitors can log in to Have A Night Day website. 
+2. Web application visitors can log in to the Have A Night Day website. 
 
 ## Evaluation Criteria
 1. The web application can runs.
@@ -12,6 +12,10 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-- **Retrospective:** In iteration 1, after we retrospective, all works are finished. 
+- **Retrospective:** In iteration 1, after we retrospective, all works are finished.
+    - **What went right?:** the project repositories have created, the project proposal has mockups, a web application was started with Django, the databases were set up, a web application has the first model and a basic login page.
+    - **What went wrong?:** long-standing branches and using branches with the same names in our GitHub.
+    - **What can be improved?:** rename branches.
+    - **What we've done?:** we've done on the project repositories, the project proposal, the mockups of a web application, started a web application with Django, set up the databases, the first model, and basic login page.
+    - **What we're going to work on next?:**
 - **TA Suggestions:** Don't use long-standing branches. If you are not using long-standing branches and are just using branches with the same names, stop doing that also. It's confusing to people reading the commit history. To enable screen reader support, press Ctrl+Alt+Z To learn about keyboard shortcuts, press Ctrl+slash. 
-
