@@ -14,7 +14,7 @@
 - **Retrospective:** 
     - **What went right?:** In this iteration, almost all work completed on time and on an iteration plan. We improve the main profile page and add unit tests to the code.
     - **What went wrong?:** In iteration 6, we have nothing wrong. 
-    - **What can be improved?:** We will try to get the job done on time on every iterations.
+    - **What can be improved?:** We will try to get the jobs done on time on every iterations.
     - **What we've done?:** User's information shows on the profile page and a web application shows the completed profile page.
     - **What we're going to work on next?:** After our daily meetings, we discussed the work that we will do on the next iteration, we will make a web application that has a feature about edit the profile that web visitors can edit the profile. 
 - **TA Suggestions:** No TA Suggestions.
