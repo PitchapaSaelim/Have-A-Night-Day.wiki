@@ -2,7 +2,6 @@
 
 ## Features
 1. A web application has a feature that provides knowledge and suggestions about sleeping well.
-2. Web application visitors can choose a profile picture.
 
 ## Evaluation Criteria
 1. The web application can runs.
