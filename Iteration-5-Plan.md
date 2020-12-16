@@ -18,4 +18,4 @@
     - **What can be improved?:** In this iteration, after we retrospective, some works are not done because of the problem that we didn't have enough time. We try to get the job done faster. The feature in this iteration has some bug that we will fix in the next iteration. From TA Suggestions, we will improve the pull requests to cover more features and take a longer and more detailed review of the code than before.
     - **What we've done?:** Users' sleep data are stored in the database, a web application shows the completed page when users calculate, and web visitors can calculate the sleep cycle when they input time.
     - **What we're going to work on next?:** Make a web application that has features on the profile page.
-- **TA Suggestions:** No TA Suggestions.
+- **TA Suggestions:** NO TA Suggestions.
