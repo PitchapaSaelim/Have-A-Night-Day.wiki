@@ -13,9 +13,9 @@
 
 ## Retrospective and TA Suggestions
 - **Retrospective:** 
-    - **What went right?:** 
-    - **What went wrong?:** 
-    - **What can be improved?:**
-    - **What we've done?:**
-    - **What we're going to work on next?:**
-- **TA Suggestions:** 
+    - **What went right?:** We improved the edit profile page.
+    - **What went wrong?:** In this iteration, after our daily meetings, the work was not done on time.
+    - **What can be improved?:** We try to manage time according to the work on the task board and try to complete it on time.
+    - **What we've done?:** We make a web application that web visitors can edit profiles.
+    - **What we're going to work on next?:** We will make a web application that has features on the information page and users can assess their health by looking at sleep cycles.
+- **TA Suggestions:** No TA Suggestions.
