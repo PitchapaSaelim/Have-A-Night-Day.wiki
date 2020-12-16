@@ -18,4 +18,4 @@
     - **What can be improved?:** We will try to arrange the time and work accordingly.
     - **What we've done?:** In iteration 4, we have more tasks than the previous iteration but we have done all works. A web application can collect birthday and gender from users’ profiles. The calculator in a web application can calculate. 
     - **What we're going to work on next?:** Make a web application that can collect the sleep data from the sleep cycle calculated from the user's input time.
-- **TA Suggestions:** No TA Suggestions.
+- **TA Suggestions:** Later PRs might be too small. If it isn't a complete feature, reviewers will have a hard time reviewing. In README.md has Project description and Links to documents but no "getting started" and language/tools requirements.
