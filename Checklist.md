@@ -13,12 +13,12 @@
 - [ ] Optimistic, undefensive programming.
 - [ ] No syntax/runtime errors and warnings in the code.
 ### Formatting
-- [ ] Using Flake8 to capable of detecting both logical and stylistic lint.
+- [x] Using Flake8 to capable of detecting both logical and stylistic lint.
 ### Testing
-- [ ] Have a unit test for the new piece of code.
-- [ ] Tests should be readable, maintainable, performant, and adhere to established patterns.
+- [x] Have a unit test for the new piece of code.
+- [x] Tests should be readable, maintainable, performant, and adhere to established patterns.
 ### Readability
-- [ ] The code easy to understand.
-- [ ] The code has docstring describe.
-- [ ] Docstring makes the code more understandable.
-- [ ] The code located in the right package.
+- [x] The code easy to understand.
+- [x] The code has docstring describe.
+- [x] Docstring makes the code more understandable.
+- [x] The code located in the right package.
