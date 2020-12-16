@@ -12,4 +12,10 @@
 6. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-to be added.
+- **Retrospective:** 
+    - **What went right?:** 
+    - **What went wrong?:** 
+    - **What can be improved?:**
+    - **What we've done?:**
+    - **What we're going to work on next?:**
+- **TA Suggestions:** 
