@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Requirements)
 * [Project Installation Instructions](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Instructions-How-to-Install-and-Run-Locally)
 
-Iteration
+## Iteration Plan
 * [Set up a project](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Set-up-a-project)
 * [Iteration 1 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-1-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/1)
 * [Iteration 2 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-2-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/2)
@@ -16,6 +16,6 @@ Iteration
 * [Iteration 8 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-8-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/8)
 * [Iteration 9 Plan](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Iteration-9-Plan) and [Task Board](https://github.com/PitchapaSaelim/Have-A-Night-Day/projects/9)
 
-Code Review
+## Code Review
 * [Procedure](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Procedure)
 * [Checklist](https://github.com/PitchapaSaelim/Have-A-Night-Day/wiki/Checklist)
