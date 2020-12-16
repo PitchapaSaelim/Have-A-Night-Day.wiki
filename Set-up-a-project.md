@@ -1,4 +1,4 @@
-**Goal:** Main user stories of the project are written.
+**Goal:** main user stories of the project are written.
 
 ## Features
 1. Our project has a project proposal.
