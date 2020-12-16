@@ -1,17 +1,17 @@
 ## Checklists for Have-A-Night-Day Project
 ### Names 
-- [ ] No bad variable or method names.
-- [ ] Ensure that proper naming conventions.
+- [x] No bad variable or method names.
+- [x] Ensure that proper naming conventions.
 ### Functions
-- [ ] Check that each function is doing only a single thing.
-- [ ] Initialize the variable before using that in a function.
-- [ ] Check that functional aspects and interfaces of the design in the code are correct.
-- [ ] No deprecated functions in the code.
+- [x] Check that each function is doing only a single thing.
+- [x] Initialize the variable before using that in a function.
+- [x] Check that functional aspects and interfaces of the design in the code are correct.
+- [x] No deprecated functions in the code.
 ### Logic Errors and Bugs
-- [ ] Repetitive code, Magic numbers.
-- [ ] Code with potentially unintended results.
-- [ ] Optimistic, undefensive programming.
-- [ ] No syntax/runtime errors and warnings in the code.
+- [x] Repetitive code, Magic numbers.
+- [x] Code with potentially unintended results.
+- [x] Optimistic, undefensive programming.
+- [x] No syntax/runtime errors and warnings in the code.
 ### Formatting
 - [x] Using Flake8 to capable of detecting both logical and stylistic lint.
 ### Testing
