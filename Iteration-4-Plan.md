@@ -12,5 +12,10 @@
 5. All code is committed to GitHub.
 
 ## Retrospective and TA Suggestions
-- **Retrospective:** In iteration 4, we have more tasks than the previous iteration but we have done all works although there is still a little work left that is not done on time. After we retrospective, we will try to arrange the time and work accordingly. After our daily meetings, we found some bugs in the code but we already fixed them.
+- **Retrospective:** 
+    - **What went right?:** Make the admin page show the user's name on Project Objects and change the type of some HTML to get the values. Make a web application that can collect data from users’ profiles and make a basic calculator page that can calculate.
+    - **What went wrong?:** There is still a little work left that is not done on time. And after our daily meetings, we found some bugs in the code but we already fixed them.
+    - **What can be improved?:** We will try to arrange the time and work accordingly.
+    - **What we've done?:** In iteration 4, we have more tasks than the previous iteration but we have done all works. A web application can collect birthday and gender from users’ profiles. The calculator in a web application can calculate. 
+    - **What we're going to work on next?:** Make a web application that can collect the sleep data from the sleep cycle calculated from the user's input time.
 - **TA Suggestions:** No TA Suggestions.
