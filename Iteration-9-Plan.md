@@ -7,10 +7,9 @@
 1. The web application can runs.
 2. A web application shows suggestions, how to sleeping well.
 3. A web application provides knowledge about sleeping well.
-4. Web visitors can set your profile picture.
-5. The web application has CSS styling and texts are easy to read. 
-6. All code is committed to GitHub.
-7. A web application has all features and completed functions.
+4. The web application has CSS styling and texts are easy to read. 
+5. All code is committed to GitHub.
+6. A web application has all features and completed functions.
 
 ## Retrospective and TA Suggestions
 - **Retrospective:** 
