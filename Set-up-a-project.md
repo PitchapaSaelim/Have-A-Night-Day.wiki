@@ -10,7 +10,7 @@
 
 ## Retrospective and TA Suggestions
 - **Retrospective:** 
-    - **What went right?:** The project proposal has created and the mockups.
+    - **What went right?:** The project proposal and the mockups have created.
     - **What went wrong?:** The project has no repo and an empty project board.
     - **What can be improved?:** In our daily meetings, we discussed the consistency of the workload and limited time each week and we plan and organize workloads to suit each iteration. After our team retrospective and read TA Suggestions, we conclude that we should have better management of time and add more tasks to be done than before.
     - **What we've done?:** We've done the project proposal and the mockups of a web application.
